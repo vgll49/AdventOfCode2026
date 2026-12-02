@@ -80,7 +80,7 @@ Each day has its own source file containing the solutions for Part 1 and Part 2.
 | Day | ⭐ Part 1 | ⭐ Part 2 | Total |
 |-----|----------|----------|-------|
 | 01  | ⭐        | ⭐        | 2/2   |
-| 02  |          |          | 0/2   |
+| 02  | ⭐        | ⭐        | 2/2   |
 | 03  |          |          | 0/2   |
 | 04  |          |          | 0/2   |
 | 05  |          |          | 0/2   |
