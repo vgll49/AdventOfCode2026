@@ -48,6 +48,28 @@ inline std::string readText(const std::string& path) {
     return tmp;
 }
 
+inline std::string readTextNoNewline(const std::string& path) {
+    
+    std::ifstream f(path);
+    
+    if(!f.is_open())
+    {
+        std::cerr << "Could not open file: " << path << '\n';
+        return {};
+    }
+
+    std::string tmp;
+    
+    std::string line;
+
+    while (std::getline(f, line))
+    {
+        tmp += line;
+    }
+
+    return tmp;
+}
+
 inline std::vector<std::string> readTextWithNewline(const std::string& path) {
     std::vector<std::string> lines;
 
