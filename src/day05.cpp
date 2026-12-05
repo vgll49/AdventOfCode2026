@@ -5,6 +5,7 @@
 #include "utils.h"
 #include <vector>
 #include <set>
+#include <unordered_set>
 #include <queue>
 #include <chrono>
 
@@ -160,10 +161,10 @@ int main()
     std::cout << "sum of numbers is: " << sum << '\n';
 
     // --- PART TWO --- (rip brute force lol)
-    std::set<int> results_part_two = {0};
+    
+    std::unordered_set<int> results_part_two = {0};
     std::queue<int> pending_values;
     pending_values.push(0);
-
 
     // to measure the elapsed time for this algorithm
     auto start = std::chrono::steady_clock::now();
