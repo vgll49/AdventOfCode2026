@@ -6,6 +6,7 @@
 #include <vector>
 #include <set>
 #include <queue>
+#include <chrono>
 
 
 int octa(int num) 
@@ -163,7 +164,10 @@ int main()
     std::queue<int> pending_values;
     pending_values.push(0);
 
-    
+
+    // to measure the elapsed time for this algorithm
+    auto start = std::chrono::steady_clock::now();
+
     while(!pending_values.empty())
     {
         int current = pending_values.front();
@@ -192,5 +196,12 @@ int main()
         sum_part_two += res;
     }
 
+    auto end = std::chrono::steady_clock::now();
+
+    std::chrono::duration<double, std::milli> elapsed = end - start;
+
+    std::cout << "Time: " << elapsed.count() << " ms\n";
+
     std::cout << "sum of numbers is: " << sum_part_two << '\n';
+
 }
