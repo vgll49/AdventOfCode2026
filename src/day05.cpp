@@ -169,6 +169,7 @@ int main()
     // to measure the elapsed time for this algorithm
     auto start = std::chrono::steady_clock::now();
 
+    //(O(b*v))
     while(!pending_values.empty())
     {
         int current = pending_values.front();
@@ -187,7 +188,6 @@ int main()
             }
         }
     }
-
 
     // long long bc im not sure how big this will get
     long long sum_part_two = 0;
