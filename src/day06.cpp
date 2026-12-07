@@ -129,7 +129,7 @@ int main()
     std::vector<std::string> example_input = readTextWithNewline("inputs/day_06_example_input.txt");
     std::vector<std::string> real_input = readTextWithNewline("inputs/day_06_input.txt");
 
-    std::vector<std::string> input = example_input;
+    std::vector<std::string> input = real_input;
 
     std::unordered_map<int, int> test;
 
@@ -167,9 +167,23 @@ int main()
         std::cout << "size of set: " << i << " is : " << corner_sets.size() << '\n';
     }
 
-    
+    int intersection = 0;
 
+    for (int x : corner_sets[0])
+    {
+        if (corner_sets[1].contains(x) &&
+            corner_sets[2].contains(x) &&
+            corner_sets[3].contains(x))
+        {
+            intersection = x;
+        }
+    }
 
+    std::cout << "The middle of the grid is: " << intersection << '\n';
 
-    // i guess: use bfs to search all edges with edges to middle operations and add this to a vector? the id that occurs in all 
+    // --- PART TWO --- 
+    // Cords are (y,x)
+    // The light with ID 1 goes at coordinates 47,30.
+    // The light with ID 2 goes at coordinates 29,59.
+    // The light with ID 3 goes at coordinates 56,35.
 }
