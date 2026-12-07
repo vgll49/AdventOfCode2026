@@ -284,6 +284,7 @@ int main()
     std::cout << "B: " << corner_b << '\n';
     std::cout << "C: " << corner_c << '\n';
     std::cout << "D: " << corner_d << '\n';
+    
     int side_length = static_cast<int>(std::sqrt(num_vertices));
 
     if (side_length * side_length != num_vertices)
