@@ -84,4 +84,6 @@ Each day has its own source file containing the solutions for Part 1 and Part 2.
 | 03  | ⭐        | ⭐        | 2/2   |
 | 04  | ⭐        | ⭐        | 2/2   |
 | 05  | ⭐        | ⭐        | 2/2   |
-| **Total** | **5** | **5** | **10/10** |
+| 06  | ⭐        | ⭐     | 2/2   |
+| 07  |         |         | 0/2   |
+| **Total** | **6** | **6** | **12/14** |
